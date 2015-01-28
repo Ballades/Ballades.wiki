@@ -7,5 +7,3 @@ Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur 
 ## Architecture
 
 # Choix techniques
-
-# Exigences minimales requises
