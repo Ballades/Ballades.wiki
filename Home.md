@@ -4,4 +4,8 @@ Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur 
 
 # Conception
 
+## Diagramme de classe
+
+## Architecture
+
 # Exigences minimales requises
