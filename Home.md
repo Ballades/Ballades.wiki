@@ -2,8 +2,6 @@ Bienvenue sur le wiki de Ballades ! Vous y trouverez plus d'informations sur les
 
 # Decription
 
-Vivez une expérience musicale unique : le chant secret des arbres du Parc !
-
 Ballades est une application d’expériences sonores. Muni de vos écouteurs dans le parc de la tête d’Or, vous entendrez pour chaque arbre autour de vous un son. L’ensemble de la forêt créera pour vous une ambiance relaxante, un paysage sonore unique.
 
 Branchez vos écouteurs et laissez-vous guider par le son !
