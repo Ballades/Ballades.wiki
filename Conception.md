@@ -8,8 +8,8 @@ La _StartActivity_ est l'activité principale de l'application.
 
 Voici ses rôles :
 
-* Appelle à sa création le service PureData (`onCreate()`)
-* Initialise les composants visuels,
+* Appelle à sa création le service PureData `initPd()`,
+* Initialise les composants visuels `initGui()`,
 * Gère l'interaction avec l'utilisateur (clics).
 
 ## LocationProvider
