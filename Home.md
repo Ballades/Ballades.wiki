@@ -18,4 +18,7 @@ L’ambiance que vous entendrez dépendra directement de votre position, au bord
 
 * [Conception](https://github.com/Ballades/Ballades/wiki/Conception) : Une vue générale du fonctionnement de l'application
 * [Instructions d'installation](https://github.com/Ballades/Ballades/wiki/Instructions-d%27installation) : Tout le nécessaire pour pouvoir commencer à développer
+* [Evolution](https://github.com/Ballades/Ballades/wiki/Evolutions) : Des pistes d"volution pour le projet
 * [Librairies](https://github.com/Ballades/Ballades/wiki/Librairies) : Une descriptions des librairies utilisées pour le projet
+* [License et esprit](https://github.com/Ballades/Ballades/wiki/License-et-esprit)
+* [Remerciements](https://github.com/Ballades/Ballades/wiki/Remerciements)
