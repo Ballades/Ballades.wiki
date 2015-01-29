@@ -51,13 +51,11 @@ Il faut dans un premier temps calculer l'angle formé entre la source sonore, l'
 Pour ce faire, l'angle θ₁ avec le nord est récupéré depuis le _LocationProvider_, et ajouté à θ₂, l'angle calculé location du son/utilisateur/Nord.
 <img src="http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/Screenshot%20from%202015-01-29%20214006_zpskjr6qstb.png" border="0" alt=" photo Screenshot from 2015-01-29 214006_zpskjr6qstb.png" height="400"/>
 
-## SamplePlayer
+Enfin, le ratio gauche / droite est calculé à partir de l'angle.
 
-Le fichier _sample_player_ prend en entrée l'état sonore désiré et l'applique à la sortie des écouteurs.
+## Fichier PureData
 
-### Fonctionnement détaillé
-
-[à remplir]
+Le fichier PureData prend en entrée l'état sonore désiré et l'applique à la sortie des écouteurs.
 
 ## Initialisation BDD
 
