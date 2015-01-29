@@ -5,7 +5,7 @@
 * L'**INSA de Lyon**, pour nous avoir donné temps de mener ce projet.
 * **Daniel CULSAN** et **Flexikon**, pour les photos postées sur Google Play.
 
-## Développeurs initiaux
+### Développeurs initiaux
 
 * Sylvain Abadie 
 * Quentin Coursodon
