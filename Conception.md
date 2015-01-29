@@ -37,10 +37,22 @@ Le _SoundPlayer_ prend en entrée l'état musical désiré (donné par le TreeFi
 
 ## SamplePlayer
 
-Le fichier _sample_player_
+Le fichier _sample_player_ prend en entrée l'état sonore désiré et l'applique à la sortie des écouteurs.
+
+### Fonctionnement détaillé
+
+[à remplir]
 
 ## Initialisation BDD
 
-[à remplir]
+Lors du premier lancement de l'application, une base de données locale est générée.
+
+Celle-ci contient les _Tree_ et _Species_ :
+
+* _Tree_ contient arbres : leurs informations (position, espèce, hauteur, etc.).
+* _Species_ contient les espèces, : leur nom, numéro de piste à jouer et nombre total d'arbres.
+
+Cette base est générée à partir de deux fichiers JSON stockés localement.
+
 
 
