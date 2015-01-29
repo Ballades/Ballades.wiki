@@ -14,7 +14,7 @@ Ce service fournit au reste de l'application des informations concernant la posi
 
 #### TreeFinder
 
-ce service permet à l'application d'interagir avec le modèle et les données en base.
+Ce service permet à l'application d'interagir avec le modèle et les données en base.
 
 # Choix techniques
 
