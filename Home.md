@@ -6,6 +6,8 @@ Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur 
 
 ## Architecture globale
 
+![https://github.com/leovetter/images/blob/master/archi.png]
+
 # Choix techniques
 
 ForestWaves met à profit les capacités de plusieurs librairies. 
