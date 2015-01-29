@@ -4,8 +4,10 @@ Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur 
 
 # Conception
 
-## Diagramme de classe
-
-## Architecture
+## Architecture globale
 
 # Choix techniques
+
+ForestWaves met à profit les capacités de plusieurs librairies. 
+
+## Grenn 
