@@ -8,7 +8,7 @@ Nous pensons notamment à :
 
 * **Marker/Music** : Projet collaboratif directement adaptable. [Site](http://www.markermusic.com/)
 * **Thru-you** : Autre projet musical collaboratif très intéressant. L'adapter nécessiterait d'ajouter une couche de synchronisation à l'application. [Vidéo](https://www.youtube.com/watch?v=EsBfj6khrG4)
-* **Chants** : Une version uniquement composée de chants
+* **Chants** : Une version uniquement composée de chants, par exemple avec un thème Gospel.
 
 ## Autres lieux
 
