@@ -1,7 +1,7 @@
 Cette page liste les étapes nécessaires pour installer votre environnement de développement pour pouvoir participer au projet.
 
 ## Repository
-Récupérez le répository gitHub :+1: 
+Récupérez le répository gitHub :
 
 `git clone https://github.com/Ballades/Ballades.git`
 
@@ -11,9 +11,10 @@ Il vous faut ensuite lire les fichiers sonores, qui ne sont pas dans le réposit
 1. Téléchargez les à cette adresse
 2. Placez-le dans votre téléphone, dans le répertoire [à remplir]
 
-## Builder les librairies
-[à remplir]
-
+## Make des librairies
+1. Make de la librairie AndroidMidi
+2. Make de la librairie PdCore
+ 
 Puis lancez l'application.
 
 ## Localisation
