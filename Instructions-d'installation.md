@@ -19,6 +19,7 @@ Puis lancez l'application.
 
 ## Localisation
 Pour pouvoir entendre du son, il vous faudra vous localiser dans le Parc de la Tête d'Or, dans les paramètres de votre émulateur.
+
 Une localisation qui fonctionne : 45.776805, 4.851128
 
 C'est fait ! Vous pouvez maintenant tester.
