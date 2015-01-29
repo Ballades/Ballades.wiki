@@ -8,7 +8,7 @@ La _StartActivity_ est l'activité principale de l'application.
 
 Voici ses rôles :
 
-* Appelle à sa création le service PureData,
+* Appelle à sa création le service PureData (`onCreate()`)
 * Initialise les composants visuels,
 * Gère l'interaction avec l'utilisateur (clics).
 
@@ -27,7 +27,10 @@ Le TreeFinder, prend en entrée les données et espèces des arbres environnants
 
 Le TreeFinder est appellé régulièrement (~3 sec.) dans un Thread à priorité faible.
 
-[]
+Dans un premier temps, il récupère les arbres dans un rayon relativement large.
+
+Pour chaque arbre, il va associer un score en fonction de la distance : plus la distance est grande, plus le score est faible (fonction inverse). Les arbres seront ensuite groupés par espèce, pour faire un score d'espèce. Pour chaque espèce, un multiplicateur est appliqué (les arbres rares 
+
 
 ## SoundPlayer
 
