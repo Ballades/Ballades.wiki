@@ -25,7 +25,7 @@ Le TreeFinder, prend en entrée les données et espèces des arbres environnants
 
 ### Fonctionnement détaillé
 
-Le TreeFinder est appellé régulièrement (~3 sec.) dans un Thread à priorité faible.
+Le TreeFinder est appellé assez régulièrement (environ toutes les 750 msec.) dans un Thread à priorité faible.
 
 Dans un premier temps, il récupère les arbres dans un rayon relativement large.
 
@@ -44,7 +44,9 @@ Le _SoundPlayer_ prend en entrée l'état musical désiré (donné par le TreeFi
 
 ### Fonctionnement détaillé
 
-Le _soundPlayer_ prend en entrée des pistes, intensités et positions, et en sortie des pistes et un volume oreille droite / oreille gauche.
+Le _soundPlayer_ est appellé très régulièrement (environ toutes les 25 msec.) dans un Thread à priorité élevée.
+
+Il prend en entrée des pistes, intensités et positions, et en sortie des pistes et un volume oreille droite / oreille gauche.
 
 Il faut dans un premier temps calculer l'angle formé entre la source sonore, l'utilisateur et son orientation (direction du téléphone).
 
