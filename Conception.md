@@ -40,11 +40,13 @@ L'état désiré est enfin renvoyé.
 
 ## SoundPlayer
 
-Le _SoundPlayer_ prend en entrée l'état musical désiré (donné par le TreeFinder), et le transfère en information pour les entrées audio (pistes et volume de la sortie droite et gauche).
+Le _SoundPlayer_ prend en entrée l'état musical désiré (donné par le TreeFinder), et le transforme en prenant en compte la position fine et orientation de l'utilisateur.
 
 ### Fonctionnement détaillé
 
+Le _soundPlayer_ prend en entrée des pistes, intensités et positions, et en sortie des pistes et un volume oreille droite / oreille gauche.
 
+<img src="http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/Screenshot%20from%202015-01-29%20214006_zpskjr6qstb.png" border="0" alt=" photo Screenshot from 2015-01-29 214006_zpskjr6qstb.png"/>
 
 ## SamplePlayer
 
