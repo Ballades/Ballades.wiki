@@ -4,7 +4,9 @@ Librairies utilisées pour le projet
 libpd permet d'utiliser PureData sur android. Pure Data est un logiciel de programmation graphique pour la création musicale et multimédia en temps réel.
 
 [Article Wikipédia](http://fr.wikipedia.org/wiki/Pure_Data)
+
 [Site de la communauté](http://puredata.info/)
+
 [Répository GitHub](https://github.com/libpd/libpd)
 
 ### greenDAO
