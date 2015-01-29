@@ -9,7 +9,7 @@ libpd permet d'utiliser PureData sur android. Pure Data est un logiciel de progr
 
 [Répository GitHub](https://github.com/libpd/libpd)
 
-De cette librairie, nous n'utilisons pour le moment pas les possibilités de génération de musique, mais uniquement la lecture simultanée de plusieurs pistes.
+De cette librairie, nous n'utilisons pour le moment (v1.2) pas les possibilités de génération de musique, mais uniquement la lecture simultanée de plusieurs pistes.
 
 ### greenDAO
 greenDAO est un ORM exploitant des bases de données SQLite. Il permet de mapper nos objets Java en base de données.
@@ -20,3 +20,5 @@ greenDAO est un ORM exploitant des bases de données SQLite. Il permet de mapper
 Volley permet d'executer des requêtes HTTP. Il permet d’interroger l'API qui centralise les informations sur les arbres.
 
 [Site](http://developer.android.com/training/volley/index.html)
+
+Dans la version actuelle (v1.2) de l'application l'API centrale n'est pas utilisée, car toutes les données nécessaires sont chargées en local à partir de fichiers JSON.
