@@ -8,8 +8,8 @@ La _StartActivity_ est l'activité principale de l'application.
 
 Voici ses rôles :
 
-* Appelle à sa création le service PureData `initPd()`,
-* Initialise les composants visuels `initGui()`,
+* Appelle à sa création le service PureData,
+* Initialise les composants visuels,
 * Gère l'interaction avec l'utilisateur (clics).
 
 ## LocationProvider
@@ -29,7 +29,13 @@ Le TreeFinder est appellé régulièrement (~3 sec.) dans un Thread à priorité
 
 Dans un premier temps, il récupère les arbres dans un rayon relativement large.
 
-Pour chaque arbre, il va associer un score en fonction de la distance : plus la distance est grande, plus le score est faible (fonction inverse). Les arbres seront ensuite groupés par espèce, pour faire un score d'espèce. Pour chaque espèce, un multiplicateur est appliqué (les arbres rares 
+Pour chaque arbre, il va associer un score en fonction de la distance (`getScore()`) : plus la distance est grande, plus le score est faible (fonction inverse). Les arbres seront ensuite groupés par espèce, pour faire un score d'espèce. Pour chaque espèce, un multiplicateur est appliqué, les arbres rares produisant plus de bruit (`getSpeciesVolumeScoreMultiplier()`).
+
+Ensuite les scores des espèces sont additionnés par piste musicale, puis les volumes calculés (fonction arctan).
+
+A chaque étape, la nouvelle position du son est calculée (`getNewCenterPosition()`).
+
+L'état désiré est enfin renvoyé.
 
 
 ## SoundPlayer
@@ -37,6 +43,8 @@ Pour chaque arbre, il va associer un score en fonction de la distance : plus la 
 Le _SoundPlayer_ prend en entrée l'état musical désiré (donné par le TreeFinder), et le transfère en information pour les entrées audio (pistes et volume de la sortie droite et gauche).
 
 ### Fonctionnement détaillé
+
+
 
 ## SamplePlayer
 
