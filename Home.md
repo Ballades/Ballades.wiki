@@ -1,4 +1,4 @@
-Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur les choix techniques et la conception propre à l'application
+Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur la conception et les choix techniques propre à l'application
 
 # Conception
 
