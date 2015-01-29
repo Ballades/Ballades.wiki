@@ -1,6 +1,6 @@
-Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur les choix techniques, la conception et les exigences minimales requises pour faire fonctionner l'application sur votre smartphone.
+Bienvenue sur le wiki de Ballades ! Vous y trouverez plus d'informations sur les choix techniques, la conception et les exigences minimales requises pour faire fonctionner l'application sur votre smartphone.
 
-# Comportement générale
+# Comportement général
 
 # Conception
 
@@ -9,8 +9,7 @@ Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur 
 ![image architecture globale](https://github.com/leovetter/images/blob/master/archi.png)
 
 # Choix techniques
-
-ForestWaves met à profit les capacités de plusieurs librairies. 
+Ballades met à profit les capacités de plusieurs librairies. 
 
 ### greenDAO
 greenDAO est un ORM exploitant des bases de données SQLite. Il permet de mapper nos objets Java en base de données.
