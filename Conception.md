@@ -14,14 +14,20 @@ Voici ses rôles :
 
 ## LocationProvider
 
-Le location provider récupère fréquemment :
+Le _locationProvider_ récupère fréquemment :
 
 * la position de l'utilsateur via le GPS,
 * l'orientation de l'utilisateur par rapport au nord, en utilisant l'accéléromètre et le champ magnétique.
 
 ## TreeFinder
 
-[à remplir]
+Le TreeFinder, prend en entrée les données et espèces des arbres environnants. A partir de celle-ci, il calcule les pistes musicales à jouer, leur intensité et leur position spatiale.
+
+### Fonctionnement détaillé
+
+Le TreeFinder est appellé régulièrement (~3 sec.) dans un Thread à priorité faible.
+
+[]
 
 ## SoundPlayer
 
