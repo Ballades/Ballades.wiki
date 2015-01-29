@@ -1,0 +1,26 @@
+Voici les pistes que nous avons pour la suite de cette application.
+
+## Thèmes musicaux
+
+Il serait tout à fait possible d'adapter le concept pour d'autres thèmes musicaux. Nous pensons notamment à :
+
+* **Thru-you** : Autre projet collaboratif très intéressant. L'adapter nécessiterait d'ajouter une couche de synchronisation à l'application. [Vidéo](https://www.youtube.com/watch?v=EsBfj6khrG4)
+* Chants : Une version uniquement composée de chants
+
+## Autres lieux
+
+Il existe très certainement d'autres endroits où la position GPS des arbres est enregistrée. Avec relativement peu de travail, il serait possible d'exporter le concept à ces endroits.
+
+## Mode running
+
+Pour les joggeurs avoir un mode dans lequel le tempo est synchronisé avec les pas pourrait être une bonne idée.
+
+Cela nécessiterait certainement d'utilisée de la musique générée, et non enregistrée.
+
+## Autres objets
+
+Il est également possible de faire varier la musique en fonction que d'autres objets que les arbres, car c'est principalement la position qui est importante.
+
+## Projets non-musicaux
+
+Il serait possible d'uitiliser d'autres sorties que de la musique. Par exemple des enregistrements explicatifs géo-localisée, comme une audio-visite.
