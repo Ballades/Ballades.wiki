@@ -31,11 +31,13 @@ Le TreeFinder est appellé régulièrement (~3 sec.) dans un Thread à priorité
 
 ## SoundPlayer
 
-[à remplir]
+Le _SoundPlayer_ prend en entrée l'état musical désiré (donné par le TreeFinder), et le transfère en information pour les entrées audio (pistes et volume de la sortie droite et gauche).
 
-## PureData
+### Fonctionnement détaillé
 
-[à remplir]
+## SamplePlayer
+
+Le fichier _sample_player_
 
 ## Initialisation BDD
 
