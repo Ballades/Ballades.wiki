@@ -13,7 +13,7 @@ L’ambiance que vous entendrez dépendra directement de votre position, au bord
 
 
 ![Image du store 1](http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/asset1_zpshkf4vdgv.jpg)
-![Image du store 1](http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/asset1_zpshkf4vdgv.jpg)
-
+![Image du store 2](http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/asset2_zpsxbwfnv6h.jpg)
+![Image du store 3](http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/asset3_zpsft2m03zp.jpg)
 
 
