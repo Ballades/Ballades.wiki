@@ -2,23 +2,36 @@
 
 ![image architecture globale](https://github.com/leovetter/images/blob/master/archi.png)
 
-## Fonctionnement du LocationProvider
+## StartActivity
+
+La _StartActivity_ est l'activité principale de l'application.
+
+Voici ses rôles :
+
+* Appelle à sa création le service PureData,
+* Initialise les composants visuels,
+* Gère l'interaction avec l'utilisateur (clics).
+
+## LocationProvider
+
+Le location provider récupère fréquemment :
+
+* la position de l'utilsateur via le GPS,
+* l'orientation de l'utilisateur par rapport au nord, en utilisant l'accéléromètre et le champ magnétique.
+
+## TreeFinder
 
 [à remplir]
 
-## Fonctionnement du TreeFinder
+## SoundPlayer
 
 [à remplir]
 
-## Fonctionnement du SoundPlayer
+## PureData
 
 [à remplir]
 
-## Fonctionnement de la partie PureData
-
-[à remplir]
-
-## Fonctionnement de l'initialisation de la base de données
+## Initialisation BDD
 
 [à remplir]
 
