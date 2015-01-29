@@ -6,7 +6,7 @@ Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur 
 
 ## Architecture globale
 
-![leovetter/images/blob/master/archi.png]
+![image architecture globale](https://github.com/leovetter/images/blob/master/archi.png)
 
 # Choix techniques
 
