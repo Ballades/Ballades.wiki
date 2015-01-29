@@ -4,8 +4,8 @@ Voici les pistes que nous avons pour les évolutions possibles de cette applicat
 
 Il serait tout à fait possible d'adapter le concept pour d'autres thèmes musicaux. Nous pensons notamment à :
 
-* **Thru-you** : Autre projet collaboratif très intéressant. L'adapter nécessiterait d'ajouter une couche de synchronisation à l'application. [Vidéo](https://www.youtube.com/watch?v=EsBfj6khrG4)
-* Chants : Une version uniquement composée de chants
+* **Thru-you** : Autre projet musical collaboratif très intéressant. L'adapter nécessiterait d'ajouter une couche de synchronisation à l'application. [Vidéo](https://www.youtube.com/watch?v=EsBfj6khrG4)
+* **Chants** : Une version uniquement composée de chants
 
 ## Autres lieux
 
