@@ -1,4 +1,4 @@
-Voici les pistes que nous avons pour la suite de cette application.
+Voici les pistes que nous avons pour les évolutions possibles de cette application.
 
 ## Thèmes musicaux
 
