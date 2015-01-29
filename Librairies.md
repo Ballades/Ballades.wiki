@@ -1,4 +1,3 @@
-# Librairies
 Ballades met à profit les capacités de plusieurs librairies. 
 
 ### greenDAO
