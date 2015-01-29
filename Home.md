@@ -4,7 +4,7 @@ Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur 
 
 # Conception
 
-## Architecture globale
+### Architecture globale
 
 ![image architecture globale](https://github.com/leovetter/images/blob/master/archi.png)
 
@@ -12,4 +12,6 @@ Bienvenue sur le wiki de ForestWaves ! Vous y trouverez plus d'informations sur 
 
 ForestWaves met à profit les capacités de plusieurs librairies. 
 
-## Grenn 
+### greenDao
+
+greenDao est un ORM exploitant des bases de données SQLite. Il permet de mapper nos objets Java en base de données. 
