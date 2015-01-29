@@ -14,4 +14,8 @@ L’ambiance que vous entendrez dépendra directement de votre position, au bord
 <img src="http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/asset2_zpsxbwfnv6h.jpg" border="0" alt="Image du store 2" height="300"/>
 <img src="http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/asset3_zpsft2m03zp.jpg" border="0" alt="Image du store 3" height="300"/>
 
+## Wiki
 
+* [Conception](https://github.com/Ballades/Ballades/wiki/Conception) : Une vue générale du fonctionnement de l'application
+* [Instructions d'installation](https://github.com/Ballades/Ballades/wiki/Instructions-d%27installation) : Tout le nécessaire pour pouvoir commencer à développer
+* [Librairies](https://github.com/Ballades/Ballades/wiki/Librairies) : Une descriptions des librairies utilisées pour le projet
