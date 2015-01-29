@@ -49,7 +49,7 @@ Le _soundPlayer_ prend en entrée des pistes, intensités et positions, et en so
 Il faut dans un premier temps calculer l'angle formé entre la source sonore, l'utilisateur et son orientation (direction du téléphone).
 
 Pour ce faire, l'angle θ₁ avec le nord est récupéré depuis le _LocationProvider_, et ajouté à θ₂, l'angle calculé location du son/utilisateur/Nord.
-<img src="http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/Screenshot%20from%202015-01-29%20214006_zpskjr6qstb.png" border="0" alt=" photo Screenshot from 2015-01-29 214006_zpskjr6qstb.png"/>
+<img src="http://i1113.photobucket.com/albums/k507/Nicolas_Reynolds/Screenshot%20from%202015-01-29%20214006_zpskjr6qstb.png" border="0" alt=" photo Screenshot from 2015-01-29 214006_zpskjr6qstb.png" height="200"/>
 
 ## SamplePlayer
 
