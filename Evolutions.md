@@ -1,4 +1,5 @@
 Voici les pistes que nous avons pour les évolutions possibles de cette application.
+Si vous souhaitez vous lancez dans le développement de l'une d'entre elles, n'hésitez pas !
 
 ## Thèmes musicaux
 
