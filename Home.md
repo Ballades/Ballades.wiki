@@ -6,7 +6,7 @@ Ballades est une application d’expériences sonores. Muni de vos écouteurs da
 
 Branchez vos écouteurs et laissez-vous guider par le son !
 
-L’ambiance que vous entendrez dépendra directement de votre position, au bord d’une forêt de pin ou au milieu des Hêtres. Sentez votre environnement évoluer au fur et à mesure de vos déplacements.
+L’ambiance que vous entendrez dépendra directement de votre position, au bord d’une forêt de pins ou au milieu de hêtres. Sentez votre environnement évoluer au fur et à mesure de vos déplacements.
 
 -- Ne fonctionne qu'au Parc de la tête d'Or, à Lyon --
 
