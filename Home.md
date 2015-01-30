@@ -23,3 +23,8 @@ L’ambiance que vous entendrez dépendra directement de votre position, au bord
 * [Librairies](https://github.com/Ballades/Ballades/wiki/Librairies) : Une description des librairies utilisées pour le projet
 * [License et esprit](https://github.com/Ballades/Ballades/wiki/License-et-esprit)
 * [Remerciements](https://github.com/Ballades/Ballades/wiki/Remerciements)
+
+
+## Fonctionnalités
+
+[à venir]
