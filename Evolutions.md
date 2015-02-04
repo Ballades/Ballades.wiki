@@ -35,4 +35,4 @@ Il serait possible d'uitiliser d'autres sorties que de la musique. Par exemple d
 
 Il serait tout à fait possible de faire une version sans se repose sur des données GPS (localiser des sons à partir de manière stochastique). Cela permettrait de s'affranchir des limites de localisation.
 
-Nous pensions par exemple à une variante dans laquelles l'application proposerait à l'utilisateur de "réveiller son 6 ème sens", et pourrait entendre les voix d'esprits. Un contexte RPG / mystère est envisageable par exemple !
+Nous pensions à une variante dans laquelles l'application proposerait à l'utilisateur de "réveiller son 6 ème sens", et pourrait entendre les voix d'esprits. Un contexte RPG / mystère est envisageable par exemple !
