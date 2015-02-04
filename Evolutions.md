@@ -19,6 +19,8 @@ Il existe très certainement d'autres endroits où la position GPS des arbres es
 
 Il est également possible de faire varier la musique en fonction que d'autres objets que les arbres, car c'est principalement la position qui est importante.
 
+Par exemple, en utilisant les données de Google Maps, d'API telles que Twitter, ou de base de données ouvertes.
+
 ## Mode running
 
 Pour les joggeurs avoir un mode dans lequel le tempo est synchronisé avec les pas pourrait être une bonne idée.
@@ -27,4 +29,10 @@ Cela nécessiterait certainement d'utilisée de la musique générée, et non en
 
 ## Projets non-musicaux
 
-Il serait possible d'uitiliser d'autres sorties que de la musique. Par exemple des enregistrements explicatifs géo-localisée, comme une audio-visite.
+Il serait possible d'uitiliser d'autres sorties que de la musique. Par exemple des enregistrements explicatifs géo-localisés, comme une audio-visite.
+
+## Version sans objets physiques
+
+Il serait tout à fait possible de faire une version sans se repose sur des données GPS (localiser des sons à partir de manière stochastique). Cela permettrait de s'affranchir des limites de localisation.
+
+Nous pensions par exemple à une variante dans laquelles l'application proposerait à l'utilisateur de "réveiller son 6 ème sens", et pourrait entendre les voix d'esprits. Un contexte RPG / mystère est envisageable par exemple !
