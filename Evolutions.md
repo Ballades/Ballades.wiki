@@ -10,6 +10,7 @@ Nous pensons notamment à :
 * **Marker/Music** : Projet collaboratif directement adaptable. [Site](http://www.markermusic.com/)
 * **Thru-you** : Autre projet musical collaboratif très intéressant. L'adapter nécessiterait d'ajouter une couche de synchronisation à l'application. [Vidéo](https://www.youtube.com/watch?v=EsBfj6khrG4)
 * **Chants** : Une version uniquement composée de chants, par exemple avec un thème Gospel.
+* **Musiques générées** : Nous n'avons pas utilisé la puissance de PureData dans notre première version. Il serait possible de créer des musiques générée, ce qui permettrait de rendre l'application plus légère et de contrôler plus finement les paramètres.
 
 ## Autres lieux
 
