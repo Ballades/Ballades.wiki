@@ -1,6 +1,6 @@
-## License
+## Licence
 
-Le projet a pour license [LGPL v3](http://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_limit%C3%A9e_GNU). Il est donc librement consultable, utilisable et modifiable par toute personne.
+Le projet a pour licence [LGPL v3](http://fr.wikipedia.org/wiki/Licence_publique_g%C3%A9n%C3%A9rale_limit%C3%A9e_GNU). Il est donc librement consultable, utilisable et modifiable par toute personne.
 
 ## Esprit
 
